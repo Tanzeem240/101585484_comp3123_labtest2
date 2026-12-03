@@ -1,16 +1,41 @@
-# React + Vite
+# 101585484_comp3123_labtest2 – Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React weather app that shows the current weather and a 5-day forecast for any city.
 
-Currently, two official plugins are available:
+**Live demo:** https://101585484-comp3123-labtest2.vercel.app/ 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## API Used
+[OpenWeatherMap](https://openweathermap.org/api)
+- Current weather: `/data/2.5/weather`
+- 5-day forecast: `/data/2.5/forecast`
+- Icons: `https://openweathermap.org/img/wn/{icon}@2x.png`
 
-## React Compiler
+## Tech
+React (Vite), axios, RxJS, CSS (Montserrat font), Vercel hosting.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
+- Search any city, plus quick-select city buttons
+- Temperature, condition, icon, feels like, humidity, wind, pressure, min/max, visibility, clouds, sunrise/sunset
+- 5-day forecast
+- Background theme changes with the weather (clear, clouds, rain, snow, etc.)
+- Error message for invalid cities
 
-## Expanding the ESLint configuration
+## Setup
+1. `git clone https://github.com/Tanzeem240/101585484_comp3123_labtest2.git`
+2. `npm install`
+3. Create `.env.local` with `VITE_OWM_API_KEY=your_key`
+4. `npm run dev`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Screenshots
+### Home (Toronto)
+![Home](screenshots/home.png)
+### Search result
+![Search](screenshots/search.png)
+### Error state
+![Error](screenshots/error.png)
+### Postman
+![Postman](screenshots/postman.png)
+
+## Notes / Assumptions
+- Temperatures are in °C (`units=metric`).
+- The forecast uses the 12:00 reading from the free 3-hour forecast for each day.
