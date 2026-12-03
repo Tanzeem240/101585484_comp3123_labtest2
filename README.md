@@ -31,6 +31,8 @@ React (Vite), axios, RxJS, CSS (Montserrat font), Vercel hosting.
 ![Home](screenshots/home.png)
 ### Search result
 ![Search](screenshots/search.png)
+### Theme change
+![Theme](screenshots/theme.png)
 ### Error state
 ![Error](screenshots/error.png)
 ### Postman
